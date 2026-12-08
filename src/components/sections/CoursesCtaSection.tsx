@@ -28,7 +28,7 @@ export function CoursesCtaSection() {
           />
         </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 md:mt-20 lg:grid-cols-5">
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 md:mt-20 md:grid-cols-3 lg:grid-cols-5">
           {studyAreas.map((area, i) => {
             const Icon = areaIcons[area.slug as keyof typeof areaIcons] ?? Compass;
             return (

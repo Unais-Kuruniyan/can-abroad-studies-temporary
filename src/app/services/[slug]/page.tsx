@@ -151,7 +151,7 @@ export default async function ServiceDetailPage({
         <div className="container">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-line pb-5">
             <h2 className="!text-3xl !font-light md:!text-4xl">Other CANBROAD Services</h2>
-            <Link href="/services" className="font-medium text-navy hover:text-brand-red">
+            <Link href="/services" className="inline-flex min-h-11 items-center py-2 font-medium text-navy hover:text-brand-red">
               All Services &rarr;
             </Link>
           </div>

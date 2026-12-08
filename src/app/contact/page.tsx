@@ -108,16 +108,16 @@ export default function ContactPage() {
                 </span>
                 <div>
                   <h3 className="!text-xl !font-semibold text-navy-deep">Direct Hotline</h3>
-                  <p className="mt-1 space-y-1 text-lg">
+                  <p className="mt-1 text-lg">
                     <a
                       href={contact.primary.tel}
-                      className="block font-medium text-navy hover:text-brand-red"
+                      className="flex min-h-11 items-center font-medium text-navy hover:text-brand-red"
                     >
                       {contact.primary.display} (Primary / WhatsApp)
                     </a>
                     <a
                       href={contact.secondary.tel}
-                      className="block text-body hover:text-navy"
+                      className="flex min-h-11 items-center text-body hover:text-navy"
                     >
                       {contact.secondary.display} (Secondary)
                     </a>
@@ -139,7 +139,7 @@ export default function ContactPage() {
                     href={whatsappLink()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-block font-medium text-whatsapp-dark hover:underline"
+                    className="mt-1 inline-flex min-h-11 items-center font-medium text-whatsapp-dark hover:underline"
                   >
                     Open WhatsApp Chat &rarr;
                   </a>
@@ -154,7 +154,7 @@ export default function ContactPage() {
                   <h3 className="!text-xl !font-semibold text-navy-deep">Email</h3>
                   <a
                     href={`mailto:${contact.email}`}
-                    className="mt-1 inline-block text-lg font-medium text-navy underline hover:text-brand-red"
+                    className="mt-1 inline-flex min-h-11 items-center break-all text-lg font-medium text-navy underline hover:text-brand-red sm:break-words"
                   >
                     {contact.email}
                   </a>

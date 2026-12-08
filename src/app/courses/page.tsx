@@ -78,7 +78,7 @@ export default function CoursesPage() {
             <h2 className="border-b-2 border-navy/15 pb-5 !text-3xl !font-light md:!text-4xl">
               Supported <span className="font-accent font-bold">Study Areas</span>
             </h2>
-            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
               {studyAreas.map((area, i) => {
                 const Icon = areaIcons[area.slug as keyof typeof areaIcons] ?? Compass;
                 return (

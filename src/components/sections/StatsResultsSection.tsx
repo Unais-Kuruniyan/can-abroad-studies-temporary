@@ -28,7 +28,7 @@ export function StatsResultsSection() {
 
         <div className="mt-12 grid items-center gap-10 md:mt-20 lg:grid-cols-2 lg:gap-12">
           <Reveal direction="left">
-            <div className="grid grid-cols-2 gap-4 md:gap-5">
+            <div className="grid grid-cols-2 gap-3 sm:gap-4 md:gap-5">
               {stats.map((stat, i) => {
                 const dark = i === 1 || i === 2;
                 const Icon = iconMap[stat.id as keyof typeof iconMap] ?? Globe;
@@ -37,17 +37,17 @@ export function StatsResultsSection() {
                     key={stat.id}
                     className={
                       dark
-                        ? "flex flex-col justify-between rounded-2xl bg-navy-deep p-5 text-white shadow-lift md:p-8"
-                        : "flex flex-col justify-between rounded-2xl border border-line bg-white p-5 text-navy-deep shadow-card md:p-8"
+                        ? "flex flex-col justify-between rounded-2xl bg-navy-deep p-4 text-white shadow-lift sm:p-5 md:p-8"
+                        : "flex flex-col justify-between rounded-2xl border border-line bg-white p-4 text-navy-deep shadow-card sm:p-5 md:p-8"
                     }
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`flex h-10 w-10 items-center justify-center rounded-xl ${
+                        className={`flex h-9 w-9 items-center justify-center rounded-xl sm:h-10 sm:w-10 ${
                           dark ? "bg-white/15 text-white" : "bg-surface text-navy"
                         }`}
                       >
-                        <Icon className="h-5 w-5" aria-hidden="true" />
+                        <Icon className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
                       </span>
                       <span
                         className={`h-2 w-2 rounded-full ${
@@ -55,16 +55,16 @@ export function StatsResultsSection() {
                         }`}
                       />
                     </div>
-                    <div className="mt-5">
+                    <div className="mt-4 sm:mt-5">
                       <p
-                        className={`font-sans text-4xl font-normal md:text-5xl ${
+                        className={`font-sans text-3xl font-normal sm:text-4xl md:text-5xl ${
                           dark ? "text-white" : "text-navy-deep"
                         }`}
                       >
                         <CountUp value={stat.value} suffix={stat.id === "countries" ? "" : "+"} />
                       </p>
                       <h3
-                        className={`mt-2 !text-lg !font-medium md:!text-xl ${
+                        className={`mt-1.5 !text-[0.95rem] !font-medium sm:mt-2 sm:!text-lg md:!text-xl ${
                           dark ? "!text-white/90" : "!text-body"
                         }`}
                       >
@@ -89,13 +89,13 @@ export function StatsResultsSection() {
                 title="Take a Tour with CANBROAD"
                 watchUrl={tourVideo.watchUrl}
               />
-              <div className="flex items-center justify-between px-2 pt-4 pb-1 text-sm text-muted">
+              <div className="flex flex-wrap items-center justify-between gap-2 px-2 pt-3 pb-1 text-sm text-muted">
                 <span>Take a Tour — CANBROAD Overview</span>
                 <a
                   href={tourVideo.watchUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium text-navy hover:text-brand-red"
+                  className="inline-flex min-h-11 items-center font-medium text-navy hover:text-brand-red"
                 >
                   Watch on YouTube &rarr;
                 </a>

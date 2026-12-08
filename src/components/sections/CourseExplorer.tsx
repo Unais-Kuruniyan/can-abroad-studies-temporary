@@ -83,7 +83,7 @@ export function CourseExplorer() {
                 aria-pressed={selectedLevel === "all"}
                 onClick={() => setSelectedLevel("all")}
                 className={cn(
-                  "rounded-full px-4 py-2 text-sm font-normal transition",
+                  "min-h-11 rounded-full px-4 py-2 text-sm font-normal transition",
                   selectedLevel === "all"
                     ? "bg-navy text-white"
                     : "border border-line bg-white text-body hover:border-navy",
@@ -98,7 +98,7 @@ export function CourseExplorer() {
                   aria-pressed={selectedLevel === lvl}
                   onClick={() => setSelectedLevel(lvl)}
                   className={cn(
-                    "rounded-full px-4 py-2 text-sm font-normal transition",
+                    "min-h-11 rounded-full px-4 py-2 text-sm font-normal transition",
                     selectedLevel === lvl
                       ? "bg-navy text-white"
                       : "border border-line bg-white text-body hover:border-navy",
@@ -120,7 +120,7 @@ export function CourseExplorer() {
                 aria-pressed={selectedArea === "all"}
                 onClick={() => setSelectedArea("all")}
                 className={cn(
-                  "rounded-full px-4 py-2 text-sm font-normal transition",
+                  "min-h-11 rounded-full px-4 py-2 text-sm font-normal transition",
                   selectedArea === "all"
                     ? "bg-navy text-white"
                     : "border border-line bg-white text-body hover:border-navy",
@@ -135,7 +135,7 @@ export function CourseExplorer() {
                   aria-pressed={selectedArea === area.slug}
                   onClick={() => setSelectedArea(area.slug)}
                   className={cn(
-                    "rounded-full px-4 py-2 text-sm font-normal transition",
+                    "min-h-11 rounded-full px-4 py-2 text-sm font-normal transition",
                     selectedArea === area.slug
                       ? "bg-navy text-white"
                       : "border border-line bg-white text-body hover:border-navy",
@@ -233,10 +233,10 @@ export function CourseExplorer() {
 
                 <p className="mt-3 line-clamp-3 flex-1 text-sm text-muted">{dest.summary}</p>
 
-                <div className="mt-6 flex items-center justify-between gap-3 border-t border-line pt-4">
+                <div className="mt-5 flex items-center justify-between gap-3 border-t border-line pt-3">
                   <Link
                     href={`/destinations/${dest.slug}`}
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-navy hover:text-brand-red"
+                    className="inline-flex min-h-11 items-center gap-1.5 py-2 text-sm font-medium text-navy hover:text-brand-red"
                   >
                     Country Guide
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />

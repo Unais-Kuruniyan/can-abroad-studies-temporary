@@ -102,11 +102,11 @@ export function Header() {
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-[transform,background-color,box-shadow,padding] duration-300 ease-in-out",
           hidden && !drawerOpen ? "-translate-y-full" : "translate-y-0",
-          scrolled ? "bg-white/95 py-2 shadow-[0_6px_24px_-12px_rgb(32_43_120/0.35)] backdrop-blur-md" : "bg-transparent py-4 md:py-6",
+          scrolled ? "bg-white/95 py-2 shadow-[0_6px_24px_-12px_rgb(32_43_120/0.35)] backdrop-blur-md" : "bg-transparent py-3 sm:py-4 md:py-6",
         )}
       >
         <div className="container">
-          <div className="flex items-center justify-between gap-6">
+          <div className="flex items-center justify-between gap-4 lg:gap-6">
             <Link href="/" aria-label="CANBROAD - home" className="relative block shrink-0">
               <span className="grid">
                 <Image
@@ -117,7 +117,7 @@ export function Header() {
                   priority
                   sizes="(min-width: 768px) 90px, 70px"
                   className={cn(
-                    "col-start-1 row-start-1 h-14 w-auto transition-opacity duration-300 md:h-[68px]",
+                    "col-start-1 row-start-1 h-12 w-auto transition-opacity duration-300 sm:h-14 md:h-[68px]",
                     solid ? "opacity-0" : "opacity-100",
                   )}
                 />
@@ -131,7 +131,7 @@ export function Header() {
                   sizes="(min-width: 768px) 90px, 70px"
                   className={cn(
                     "col-start-1 row-start-1 w-auto transition-all duration-300",
-                    scrolled ? "h-12 md:h-14" : "h-14 md:h-[68px]",
+                    scrolled ? "h-11 sm:h-12 md:h-14" : "h-12 sm:h-14 md:h-[68px]",
                     solid ? "opacity-100" : "opacity-0",
                   )}
                 />
@@ -139,8 +139,8 @@ export function Header() {
             </Link>
 
             {/* Desktop navigation */}
-            <div ref={navRef} className="hidden items-center gap-6 lg:flex xl:gap-10">
-              <nav aria-label="Primary" className="flex items-center gap-5 xl:gap-8">
+            <div ref={navRef} className="hidden items-center gap-5 lg:flex xl:gap-10">
+              <nav aria-label="Primary" className="flex items-center gap-4 xl:gap-8">
                 {mainNav.map((link) => {
                   const active = isActive(pathname, link);
                   const hasChildren = Boolean(link.children?.length);
@@ -157,7 +157,7 @@ export function Header() {
                           href={link.href}
                           aria-current={active ? "page" : undefined}
                           className={cn(
-                            "group relative py-2 text-base font-light transition-colors duration-300 xl:text-lg",
+                            "group relative whitespace-nowrap py-2 text-[0.95rem] font-light transition-colors duration-300 xl:text-lg",
                             scrolled ? "text-navy-deep hover:text-navy" : "text-white",
                             active && "font-normal",
                           )}
@@ -245,7 +245,7 @@ export function Header() {
                 </Link>
                 <Link
                   href={headerCtas.primary.href}
-                  className="rounded-lg bg-brand-red px-5 py-2.5 text-base text-white transition-colors duration-300 hover:bg-brand-red-dark xl:px-6 xl:text-lg"
+                  className="whitespace-nowrap rounded-lg bg-brand-red px-4 py-2.5 text-[0.95rem] text-white transition-colors duration-300 hover:bg-brand-red-dark xl:px-6 xl:text-lg"
                 >
                   {headerCtas.primary.label}
                 </Link>

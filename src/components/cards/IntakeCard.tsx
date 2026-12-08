@@ -36,12 +36,12 @@ export function IntakeCard({ destination, seasons }: IntakeCardProps) {
           <span>{seasons}</span>
         </p>
 
-        <div className="mt-auto grid grid-cols-2 gap-2.5 sm:gap-3">
+        <div className="mt-auto grid grid-cols-1 gap-2.5 min-[400px]:grid-cols-2 sm:gap-3">
           <ButtonLink
             href={`/destinations/${destination.slug}`}
             variant="primary"
             size="sm"
-            className="w-full !px-2 !text-[0.8125rem] sm:!px-3 sm:!text-[0.95rem]"
+            className="w-full !px-2.5 !text-sm sm:!px-3 sm:!text-[0.95rem]"
           >
             Know More
           </ButtonLink>
@@ -49,7 +49,7 @@ export function IntakeCard({ destination, seasons }: IntakeCardProps) {
             href={`/contact?destination=${encodeURIComponent(destination.name)}#enquiry`}
             variant="accent"
             size="sm"
-            className="w-full !px-2 !text-[0.8125rem] sm:!px-3 sm:!text-[0.95rem]"
+            className="w-full !px-2.5 !text-sm sm:!px-3 sm:!text-[0.95rem]"
           >
             Check Availability
           </ButtonLink>

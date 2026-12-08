@@ -65,7 +65,7 @@ export function TestimonialSlider({ items, autoplayMs = 8000 }: TestimonialSlide
               aria-hidden={i !== index}
               className="grid w-full shrink-0 items-stretch bg-white md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.4fr)]"
             >
-              <div className="relative min-h-72 bg-soft md:min-h-[26rem]">
+              <div className="relative min-h-64 bg-soft sm:min-h-72 md:min-h-[26rem]">
                 <Image
                   src={t.photo.src}
                   alt={t.photo.alt}
@@ -76,23 +76,23 @@ export function TestimonialSlider({ items, autoplayMs = 8000 }: TestimonialSlide
                   style={{ objectPosition: t.photoPosition ?? "50% 25%" }}
                 />
               </div>
-              <div className="flex flex-col justify-center p-6 sm:p-10 lg:p-14">
-                <Quote className="mb-5 h-10 w-10 text-brand-red" aria-hidden="true" />
-                <p className="text-sm font-medium tracking-[0.2em] text-brand-red uppercase">
+              <div className="flex flex-col justify-center p-5 sm:p-10 lg:p-14">
+                <Quote className="mb-4 h-8 w-8 text-brand-red sm:mb-5 sm:h-10 sm:w-10" aria-hidden="true" />
+                <p className="text-xs font-medium tracking-[0.2em] text-brand-red uppercase sm:text-sm">
                   Happy Students Testimonial
                 </p>
-                <blockquote className="mt-4 text-lg leading-relaxed font-light text-body md:text-xl">
-                  <p className="!text-lg md:!text-xl">&ldquo;{t.quote}&rdquo;</p>
+                <blockquote className="mt-3 text-base leading-relaxed font-light text-body sm:mt-4 sm:text-lg md:text-xl">
+                  <p className="!text-base sm:!text-lg md:!text-xl">&ldquo;{t.quote}&rdquo;</p>
                 </blockquote>
-                <p className="mt-6 font-accent text-2xl font-bold text-navy-deep md:text-3xl">{t.name}</p>
+                <p className="mt-5 font-accent text-xl font-bold text-navy-deep sm:mt-6 sm:text-2xl md:text-3xl">{t.name}</p>
               </div>
             </article>
           ))}
         </div>
       </div>
 
-      <div className="mt-6 flex items-center justify-between gap-4">
-        <div className="flex items-center gap-1" role="tablist" aria-label="Choose testimonial">
+      <div className="mt-5 flex items-center justify-between gap-2 sm:mt-6 sm:gap-4">
+        <div className="flex items-center gap-0.5 sm:gap-1" role="tablist" aria-label="Choose testimonial">
           {items.map((t, i) => (
             <button
               key={t.id}
@@ -101,12 +101,12 @@ export function TestimonialSlider({ items, autoplayMs = 8000 }: TestimonialSlide
               aria-selected={i === index}
               aria-label={`Show testimonial from ${t.name}`}
               onClick={() => go(i)}
-              className="flex h-6 items-center px-1"
+              className="flex min-h-11 min-w-7 items-center justify-center px-1"
             >
               <span
                 className={cn(
                   "block h-2.5 rounded-full transition-all duration-300",
-                  i === index ? "w-8 bg-navy" : "w-2.5 bg-navy/25",
+                  i === index ? "w-7 bg-navy sm:w-8" : "w-2.5 bg-navy/25",
                 )}
               />
             </button>

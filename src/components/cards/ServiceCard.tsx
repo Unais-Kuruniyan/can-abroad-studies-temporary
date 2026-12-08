@@ -41,10 +41,10 @@ export function ServiceCard({ service, index, variant = "compact", className }: 
         <p className={cn("flex-1 text-body", variant === "compact" && "line-clamp-4 text-[0.98rem]")}>
           {service.description}
         </p>
-        <div className="mt-6 border-t border-navy/10 pt-4">
+        <div className="mt-5 border-t border-navy/10 pt-3">
           <Link
             href={`/services/${service.slug}`}
-            className="inline-flex items-center gap-2 font-medium text-navy transition-colors group-hover:text-brand-red"
+            className="inline-flex min-h-11 items-center gap-2 py-2 font-medium text-navy transition-colors group-hover:text-brand-red"
           >
             Explore Service
             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />

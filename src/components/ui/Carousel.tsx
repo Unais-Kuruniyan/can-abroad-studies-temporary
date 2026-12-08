@@ -135,7 +135,7 @@ export function Carousel({
 
       <div className="mt-6 flex items-center justify-between gap-4">
         {showDots ? (
-          <div className="flex items-center gap-2" role="tablist" aria-label={`${label} slides`}>
+          <div className="flex items-center gap-1" role="tablist" aria-label={`${label} slides`}>
             {items.map((_, i) => (
               <button
                 key={i}
@@ -144,7 +144,7 @@ export function Carousel({
                 aria-selected={i === active}
                 aria-label={`Go to slide ${i + 1}`}
                 onClick={() => goTo(i)}
-                className="flex h-6 items-center"
+                className="flex min-h-11 min-w-7 items-center justify-center px-1"
               >
                 <span
                   className={cn(

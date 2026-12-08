@@ -49,7 +49,7 @@ export function PageBanner({
   imagePosition = "50% 40%",
 }: PageBannerProps) {
   return (
-    <section className="relative isolate overflow-hidden bg-[linear-gradient(100deg,#202b78_0%,#303a96_100%)] pt-32 pb-16 text-white md:pt-44 md:pb-20">
+    <section className="relative isolate overflow-hidden bg-[linear-gradient(100deg,#202b78_0%,#303a96_100%)] pt-28 pb-14 text-white sm:pt-32 sm:pb-16 md:pt-44 md:pb-20">
       <WaveBackdrop />
       <div
         aria-hidden="true"
@@ -59,7 +59,7 @@ export function PageBanner({
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_auto]">
           <div className="md:pl-6 xl:pl-20">
             {crumbs && crumbs.length > 0 && (
-              <nav aria-label="Breadcrumb" className="mb-5">
+              <nav aria-label="Breadcrumb" className="mb-4 sm:mb-5">
                 <ol className="flex flex-wrap items-center gap-1.5 text-sm text-white/75">
                   <li>
                     <Link href="/" className="hover:text-white">
@@ -68,7 +68,7 @@ export function PageBanner({
                   </li>
                   {crumbs.map((c, i) => (
                     <li key={c.label} className="flex items-center gap-1.5">
-                      <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      <ChevronRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       {c.href && i < crumbs.length - 1 ? (
                         <Link href={c.href} className="hover:text-white">
                           {c.label}
@@ -89,7 +89,7 @@ export function PageBanner({
               {after && <span className="font-light"> {after}</span>}
             </h1>
             {subtitle && (
-              <p className="mt-5 max-w-2xl text-lg text-white/85 md:text-2xl md:leading-snug">{subtitle}</p>
+              <p className="mt-4 max-w-2xl text-base text-white/85 sm:mt-5 sm:text-lg md:text-2xl md:leading-snug">{subtitle}</p>
             )}
           </div>
           {image && (

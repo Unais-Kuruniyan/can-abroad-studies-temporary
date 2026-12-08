@@ -111,16 +111,16 @@ export default function UniversitiesPage() {
                         <p className="mt-2 line-clamp-3 flex-1 text-sm text-muted">
                           {dest.summary}
                         </p>
-                        <div className="mt-5 flex items-center justify-between gap-2 border-t border-line pt-4">
+                        <div className="mt-4 flex items-center justify-between gap-2 border-t border-line pt-2">
                           <Link
                             href={`/destinations/${dest.slug}`}
-                            className="inline-flex items-center gap-1 text-sm font-medium text-navy hover:text-brand-red"
+                            className="inline-flex min-h-11 items-center gap-1 py-2 text-sm font-medium text-navy hover:text-brand-red"
                           >
                             Country Guide <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                           </Link>
                           <Link
                             href={`/contact?destination=${encodeURIComponent(dest.name)}#enquiry`}
-                            className="text-sm font-medium text-brand-red hover:underline"
+                            className="inline-flex min-h-11 items-center px-2 py-2 text-sm font-medium text-brand-red hover:underline"
                           >
                             Enquire
                           </Link>

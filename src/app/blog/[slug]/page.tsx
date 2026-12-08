@@ -98,7 +98,7 @@ export default async function BlogDetailPage({
                       <Link
                         key={d.slug}
                         href={`/destinations/${d.slug}`}
-                        className="rounded-full border border-line bg-surface px-4 py-1.5 text-sm text-navy-deep transition hover:border-navy hover:bg-navy hover:text-white"
+                        className="inline-flex min-h-10 items-center rounded-full border border-line bg-surface px-4 py-1.5 text-sm text-navy-deep transition hover:border-navy hover:bg-navy hover:text-white"
                       >
                         {d.name}
                       </Link>
@@ -107,10 +107,10 @@ export default async function BlogDetailPage({
                 </div>
               </div>
 
-              <div className="mt-10 border-t border-line pt-6">
+              <div className="mt-10 border-t border-line pt-5">
                 <Link
                   href="/blog"
-                  className="inline-flex items-center gap-2 font-medium text-navy hover:text-brand-red"
+                  className="inline-flex min-h-11 items-center gap-2 py-2 font-medium text-navy hover:text-brand-red"
                 >
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                   Back to All Articles
@@ -165,17 +165,17 @@ export default async function BlogDetailPage({
 
               <div className="rounded-3xl border border-line bg-white p-6">
                 <h2 className="!text-xl !font-medium text-navy-deep">More Articles</h2>
-                <ul className="mt-4 space-y-3">
+                <ul className="mt-3 divide-y divide-line">
                   {related.map((r) => (
-                    <li key={r.slug} className="border-b border-line pb-3 last:border-b-0 last:pb-0">
+                    <li key={r.slug}>
                       <Link
                         href={`/blog/${r.slug}`}
-                        className="group flex items-start justify-between gap-2 text-sm text-body hover:text-navy"
+                        className="group flex min-h-11 items-center justify-between gap-2 py-3 text-sm text-body hover:text-navy"
                       >
                         <span className="font-medium text-navy-deep group-hover:text-brand-red">
                           {r.title}
                         </span>
-                        <ArrowRight className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                        <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                       </Link>
                     </li>
                   ))}

@@ -54,12 +54,12 @@ export function OfficeContactSection() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 border-y border-line">
+                <div className="grid grid-cols-1 border-y border-line sm:grid-cols-2">
                   <a
                     href={mapsSearchUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 bg-navy px-4 py-4 text-base font-normal text-white transition-colors hover:bg-navy-deep md:text-lg"
+                    className="flex min-h-12 items-center justify-center gap-2 bg-navy px-4 py-3.5 text-base font-normal text-white transition-colors hover:bg-navy-deep md:py-4 md:text-lg"
                   >
                     <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
                     Show in Map
@@ -68,7 +68,7 @@ export function OfficeContactSection() {
                     href={whatsappLink()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 bg-brand-red px-4 py-4 text-base font-normal text-white transition-colors hover:bg-brand-red-dark md:text-lg"
+                    className="flex min-h-12 items-center justify-center gap-2 bg-brand-red px-4 py-3.5 text-base font-normal text-white transition-colors hover:bg-brand-red-dark md:py-4 md:text-lg"
                   >
                     <WhatsAppIcon className="h-5 w-5 shrink-0" />
                     Chat on WhatsApp
@@ -82,20 +82,20 @@ export function OfficeContactSection() {
                   <p className="text-xs font-medium tracking-wider text-muted uppercase">
                     Direct Phone Numbers
                   </p>
-                  <div className="mt-2 space-y-1.5">
+                  <div className="mt-2 space-y-1">
                     <a
                       href={contact.primary.tel}
-                      className="flex items-center gap-2 text-base font-medium text-navy-deep hover:text-brand-red"
+                      className="flex min-h-11 items-center gap-2 text-base font-medium text-navy-deep hover:text-brand-red"
                     >
-                      <Phone className="h-4 w-4 text-brand-red" aria-hidden="true" />
-                      {contact.primary.display} (Primary)
+                      <Phone className="h-4 w-4 shrink-0 text-brand-red" aria-hidden="true" />
+                      <span>{contact.primary.display} (Primary)</span>
                     </a>
                     <a
                       href={contact.secondary.tel}
-                      className="flex items-center gap-2 text-base text-body hover:text-navy"
+                      className="flex min-h-11 items-center gap-2 text-base text-body hover:text-navy"
                     >
-                      <Phone className="h-4 w-4 text-navy" aria-hidden="true" />
-                      {contact.secondary.display}
+                      <Phone className="h-4 w-4 shrink-0 text-navy" aria-hidden="true" />
+                      <span>{contact.secondary.display}</span>
                     </a>
                   </div>
                 </div>
@@ -104,10 +104,10 @@ export function OfficeContactSection() {
                   <p className="text-xs font-medium tracking-wider text-muted uppercase">Email</p>
                   <a
                     href={`mailto:${contact.email}`}
-                    className="mt-2 flex items-center gap-2 text-base font-medium text-navy-deep hover:text-brand-red"
+                    className="mt-2 flex min-h-11 items-center gap-2 break-all text-base font-medium text-navy-deep hover:text-brand-red sm:break-words"
                   >
-                    <Mail className="h-4 w-4 text-navy" aria-hidden="true" />
-                    {contact.email}
+                    <Mail className="h-4 w-4 shrink-0 text-navy" aria-hidden="true" />
+                    <span>{contact.email}</span>
                   </a>
                 </div>
               </div>

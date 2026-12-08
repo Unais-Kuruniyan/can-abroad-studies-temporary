@@ -47,19 +47,19 @@ export function VideoFacade({ youtubeId, title, watchUrl, className }: VideoFaca
           <button
             type="button"
             onClick={() => setPlaying(true)}
-            className="group absolute inset-0 flex flex-col items-center justify-center gap-4 text-white"
+            className="group absolute inset-0 flex flex-col items-center justify-center gap-3 pb-10 text-white sm:gap-4 sm:pb-0"
             aria-label={`Play video: ${title}`}
           >
-            <span className="flex h-20 w-20 items-center justify-center rounded-full bg-brand-red shadow-lg transition-transform duration-300 group-hover:scale-110 md:h-24 md:w-24">
-              <Play className="ml-1 h-8 w-8 fill-white md:h-10 md:w-10" aria-hidden="true" />
+            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-brand-red shadow-lg transition-transform duration-300 group-hover:scale-110 sm:h-20 sm:w-20 md:h-24 md:w-24">
+              <Play className="ml-1 h-7 w-7 fill-white sm:h-8 sm:w-8 md:h-10 md:w-10" aria-hidden="true" />
             </span>
-            <span className="px-4 text-center text-lg font-light md:text-2xl">{title}</span>
+            <span className="px-4 text-center text-base font-light sm:text-lg md:text-2xl">{title}</span>
           </button>
           <a
             href={watchUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="absolute right-3 bottom-3 rounded-lg bg-white/15 px-3 py-1.5 text-xs text-white backdrop-blur-sm transition-colors hover:bg-white/30"
+            className="absolute right-3 bottom-2.5 inline-flex min-h-9 items-center rounded-lg bg-white/15 px-3 py-1.5 text-xs text-white backdrop-blur-sm transition-colors hover:bg-white/30"
           >
             Open on YouTube
           </a>

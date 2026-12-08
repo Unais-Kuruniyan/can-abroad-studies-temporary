@@ -49,8 +49,8 @@ export default async function DestinationDetailPage({
   return (
     <>
       {/* Hero image + overlapping summary card (mirrors Sterling /study-destinations/[slug]) */}
-      <section className="relative bg-white pb-12">
-        <div className="relative h-[340px] w-full overflow-hidden bg-navy-deep md:h-[420px]">
+      <section className="relative bg-white pb-10 sm:pb-12">
+        <div className="relative h-[280px] w-full overflow-hidden bg-navy-deep sm:h-[340px] md:h-[420px]">
           <Image
             src={dest.image.src}
             alt={dest.image.alt}
@@ -65,8 +65,8 @@ export default async function DestinationDetailPage({
           />
         </div>
 
-        <div className="relative z-10 container -mt-28 md:-mt-32">
-          <div className="mx-auto max-w-5xl rounded-3xl border border-line bg-surface p-6 shadow-lift sm:p-10">
+        <div className="relative z-10 container -mt-20 sm:-mt-28 md:-mt-32">
+          <div className="mx-auto max-w-5xl rounded-3xl border border-line bg-surface p-5 shadow-lift sm:p-10">
             <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
               <ol className="flex flex-wrap items-center gap-2">
                 <li>
@@ -94,7 +94,7 @@ export default async function DestinationDetailPage({
               {dest.summary}
             </p>
 
-            <div className="mt-8 grid grid-cols-2 gap-5 border-t border-line pt-6 sm:grid-cols-4">
+            <div className="mt-6 grid grid-cols-1 gap-4 border-t border-line pt-5 min-[420px]:grid-cols-2 sm:mt-8 sm:grid-cols-4 sm:gap-5 sm:pt-6">
               <div>
                 <p className="font-accent text-sm font-semibold text-navy uppercase">Capital</p>
                 <p className="mt-1 text-base font-normal text-navy-deep md:text-lg">
@@ -215,7 +215,7 @@ export default async function DestinationDetailPage({
                     <Link
                       key={a.slug}
                       href={`/courses?area=${a.slug}`}
-                      className="rounded-full border border-line bg-white px-3.5 py-1.5 text-sm text-navy-deep transition hover:border-navy hover:bg-navy hover:text-white"
+                      className="inline-flex min-h-10 items-center rounded-full border border-line bg-white px-4 py-1.5 text-sm text-navy-deep transition hover:border-navy hover:bg-navy hover:text-white"
                     >
                       {a.label}
                     </Link>
@@ -233,12 +233,12 @@ export default async function DestinationDetailPage({
               {/* Related Services */}
               <div className="rounded-3xl border border-line bg-white p-6">
                 <h3 className="!text-xl !font-medium text-navy-deep">CANBROAD Support Services</h3>
-                <ul className="mt-4 space-y-2.5">
+                <ul className="mt-4 space-y-1">
                   {services.map((s) => (
                     <li key={s.slug}>
                       <Link
                         href={`/services/${s.slug}`}
-                        className="flex items-center justify-between gap-2 text-sm text-body hover:text-navy"
+                        className="flex min-h-11 items-center justify-between gap-2 py-2 text-sm text-body hover:text-navy"
                       >
                         <span className="flex items-center gap-2">
                           <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-red" aria-hidden="true" />
@@ -260,7 +260,10 @@ export default async function DestinationDetailPage({
         <div className="container">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-line pb-5">
             <h2 className="!text-3xl !font-light md:!text-4xl">Explore More Destinations</h2>
-            <Link href="/destinations" className="font-medium text-navy hover:text-brand-red">
+            <Link
+              href="/destinations"
+              className="inline-flex min-h-11 items-center py-2 font-medium text-navy hover:text-brand-red"
+            >
               View All 8 Destinations &rarr;
             </Link>
           </div>
